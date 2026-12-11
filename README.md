@@ -44,3 +44,27 @@ Promedio Retorno: 13.00
 Promedio Espera: 7.80
 Promedio Respuesta: 2.60
 
+### 3. Ejemplo comparativo comun (q = 3)
+
+Entrada:
+- n = 5, q = 3
+- P1: llegada = 0, rafaga = 6
+- P2: llegada = 2, rafaga = 2
+- P3: llegada = 3, rafaga = 8
+- P4: llegada = 5, rafaga = 3
+- P5: llegada = 7, rafaga = 4
+
+Salida obtenida:
+Gantt:
+P1[0-3] P2[3-5] P3[5-8] P1[8-11] P4[11-14] P5[14-17] P3[17-20] P5[20-21] P3[21-23]
+
+Proc  TL  R  Fin  Ret  Esp  Resp
+P1    0   6  11   11   5    0
+P2    2   2  5    3    1    1
+P3    3   8  23   20   12   2
+P4    5   3  14   9    6    6
+P5    7   4  21   14   10   7
+
+Promedio Retorno: 11.40
+Promedio Espera: 6.80
+Promedio Respuesta: 3.20
