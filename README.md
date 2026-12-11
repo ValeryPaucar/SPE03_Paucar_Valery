@@ -18,3 +18,29 @@ Respuesta: P1=0, P2=1, P3=5, P4=5
 Promedio Retorno: 11.00
 Promedio Espera: 7.00
 Promedio Respuesta: 2.75
+
+### 2. Ejemplo propio (q = 2)
+
+Entrada:
+- n = 5, q = 2
+- P1: llegada = 0, rafaga = 5
+- P2: llegada = 1, rafaga = 3
+- P3: llegada = 3, rafaga = 6
+- P4: llegada = 4, rafaga = 2
+- P5: llegada = 6, rafaga = 4
+
+Salida obtenida:
+Gantt:
+P1[0-2] P2[2-4] P1[4-6] P3[6-8] P4[8-10] P2[10-11] P5[11-13] P1[13-14] P3[14-16] P5[16-18] P3[18-20]
+
+Proc	TL	R	Fin	Ret	Esp	Resp
+P1	0	5	14	14	9	0
+P2	1	3	11	10	7	1
+P3	3	6	20	17	11	3
+P4	4	2	10	6	4	4
+P5	6	4	18	12	8	5
+
+Promedio Retorno: 13.00
+Promedio Espera: 7.80
+Promedio Respuesta: 2.60
+
